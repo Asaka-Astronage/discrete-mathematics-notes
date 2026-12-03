@@ -16,3 +16,10 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [subsum-den](subsum-den/RESULT.md) · [資料](subsum-den/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
 - [bond-gamma](bond-gamma/RESULT.md) · [資料](bond-gamma/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
 - [rademacher-cubic](rademacher-cubic/RESULT.md) · [資料](rademacher-cubic/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+
+
+## 追加の証明と再現資料
+
+- [cyclic-difference-families/211](cyclic-difference-families/211/REPORT.md). 位数3の乗法対称性をもつ候補に限った排除。一般の差族は未決。二実装を照合、Lean なし。
+
+上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
