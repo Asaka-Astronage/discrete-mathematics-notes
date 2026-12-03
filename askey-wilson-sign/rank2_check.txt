@@ -1,0 +1,4 @@
+A=2 C=3 q=2 pairs=78
+A=2 C=3 q=1/2 pairs=78
+A=2/5 C=4/3 q=2/3 pairs=78
+three_variable_polynomial_identities=28

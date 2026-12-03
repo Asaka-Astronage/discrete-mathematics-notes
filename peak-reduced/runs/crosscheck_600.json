@@ -1,0 +1,11 @@
+{
+  "from_n": 0,
+  "to_n": 600,
+  "strip_crosscheck": true,
+  "native_crosscheck": true,
+  "inequalities": {
+    "Motzkin": 89700,
+    "Riordan": 89700
+  },
+  "failures": []
+}

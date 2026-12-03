@@ -1,0 +1,26 @@
+{
+  "size": 128,
+  "definition": "The empty path is the root. L and R select the left and right child. Unlisted internal nodes have t=0; every leaf is [1]. For t=tan(theta/2), c=(1-t^2)/(1+t^2), s=2t/(1+t^2), and the four blocks in row order are c*A_left, s*A_right, -s*A_left, c*A_right.",
+  "default_t": "0",
+  "t_by_path": {
+    "": "2/5",
+    "L": "2/5",
+    "LL": "2/5",
+    "LLR": "2/5",
+    "LLRR": "2/5",
+    "LLRRR": "1/2",
+    "RL": "-1/2",
+    "RLL": "-1/2",
+    "RLLL": "-1/2",
+    "RLLLL": "1/12",
+    "RLLLLR": "2/5"
+  },
+  "certificate": {
+    "indices": "Rows and columns are 1-based. original_row is the row label before any swaps.",
+    "eliminations": 28,
+    "original_row": 29,
+    "column": 65,
+    "signed_value": "63258624/36057875",
+    "U_max": "145/84"
+  }
+}

@@ -1,0 +1,4 @@
+Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+ProofChecks.lean passed
+(some 452, some 452)
+SpectralGrid.lean passed

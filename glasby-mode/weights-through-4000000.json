@@ -1,0 +1,1 @@
+{"m": [2, 4000000], "positive_a": "all >= 2", "positive_l": "all", "max_s": 2000001, "counts": {"prime_square_hits": 3915261, "individual_modular": 948602, "tested_after_divisibility": 948602}}

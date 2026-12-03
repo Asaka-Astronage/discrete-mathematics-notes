@@ -1,0 +1,15 @@
+{
+  "size": 512,
+  "trials": 20,
+  "seed": 261010481,
+  "simple": true,
+  "counts": {
+    "peak_at_last": 20,
+    "peak_in_U": 20,
+    "U_max_at_last": 20
+  },
+  "first_mismatches": {},
+  "max_diag_relerr": 1.7763568394002505e-15,
+  "comparison_reltol": 1e-12,
+  "numpy": "2.5.5"
+}

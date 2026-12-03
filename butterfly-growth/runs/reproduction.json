@@ -1,0 +1,30 @@
+{
+  "size": 512,
+  "trials": 1000,
+  "seed": 261010481,
+  "simple": false,
+  "counts": {
+    "peak_at_last": 180,
+    "peak_in_U": 1000,
+    "U_max_at_last": 180
+  },
+  "first_mismatches": {
+    "peak_at_last": {
+      "trial": 1,
+      "peak": 3.102072294218078,
+      "U_max": 3.102072294218078,
+      "last": 2.971793668568618,
+      "eliminations_at_peak": 189
+    },
+    "U_max_at_last": {
+      "trial": 1,
+      "peak": 3.102072294218078,
+      "U_max": 3.102072294218078,
+      "last": 2.971793668568618,
+      "eliminations_at_peak": 189
+    }
+  },
+  "max_diag_relerr": 1.6653345369377348e-15,
+  "comparison_reltol": 1e-12,
+  "numpy": "2.5.5"
+}

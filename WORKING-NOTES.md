@@ -1,0 +1,18 @@
+# Working manuscripts and verification materials
+
+Each entry links to its mathematical argument or computation. The notes record the indicated hypotheses and proof status. An internal model review is identified separately when documented. Priority is unconfirmed except for explicit attributions.
+
+- [askey-wilson-sign](askey-wilson-sign/RESULT.md) · [資料](askey-wilson-sign/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [penney-first-hit](penney-first-hit/RESULT.md) · [資料](penney-first-hit/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [stack-peak](stack-peak/RESULT.md) · [資料](stack-peak/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [butterfly-growth](butterfly-growth/RESULT.md) · [資料](butterfly-growth/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [unit-interval-graph-peaks](unit-interval-graph-peaks/RESULT.md) · [資料](unit-interval-graph-peaks/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [star-three-tokens](star-three-tokens/RESULT.md) · [資料](star-three-tokens/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [dom-comax](dom-comax/RESULT.md) · [資料](dom-comax/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [peak-reduced](peak-reduced/RESULT.md) · [資料](peak-reduced/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [restricted-perfect](restricted-perfect/RESULT.md) · [資料](restricted-perfect/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [geometric-cut](geometric-cut/RESULT.md) · [資料](geometric-cut/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [glasby-mode](glasby-mode/RESULT.md) · [資料](glasby-mode/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [subsum-den](subsum-den/RESULT.md) · [資料](subsum-den/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [bond-gamma](bond-gamma/RESULT.md) · [資料](bond-gamma/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
+- [rademacher-cubic](rademacher-cubic/RESULT.md) · [資料](rademacher-cubic/) — 他問題の作業草稿（格は未指定）。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。

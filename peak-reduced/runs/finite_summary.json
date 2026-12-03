@@ -1,0 +1,55 @@
+{
+  "method": "verify_finite.cpp, full integer products",
+  "n_min": 0,
+  "n_max": 20000,
+  "comparisons": {
+    "Motzkin": 99990000,
+    "Riordan": 99990000,
+    "total": 199980000
+  },
+  "failures": 0,
+  "chunks": [
+    {
+      "n_min": 0,
+      "n_max": 8000,
+      "comparisons_per_family": 15996000,
+      "log": "direct_0_8000.json"
+    },
+    {
+      "n_min": 8001,
+      "n_max": 12000,
+      "comparisons_per_family": 19998000,
+      "log": "direct_8001_12000.json"
+    },
+    {
+      "n_min": 12001,
+      "n_max": 14500,
+      "comparisons_per_family": 16561250,
+      "log": "direct_12001_14500.json"
+    },
+    {
+      "n_min": 14501,
+      "n_max": 16100,
+      "comparisons_per_family": 12239200,
+      "log": "direct_14501_16100.json"
+    },
+    {
+      "n_min": 16101,
+      "n_max": 17500,
+      "comparisons_per_family": 11759300,
+      "log": "direct_16101_17500.json"
+    },
+    {
+      "n_min": 17501,
+      "n_max": 18750,
+      "comparisons_per_family": 11327500,
+      "log": "direct_17501_18750.json"
+    },
+    {
+      "n_min": 18751,
+      "n_max": 20000,
+      "comparisons_per_family": 12108750,
+      "log": "direct_18751_20000.json"
+    }
+  ]
+}
