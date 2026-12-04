@@ -1,0 +1,5 @@
+0.84439454316180826546 < H(X+X') - H(X) < 0.84439454316180826547 nats
+primitive collision directions up to sign: 480
+minimal projected entropy (floating point): 1.84894538 nats at (7,-5)
+conditional entropy H(X|7x-5y): 1.87257772 nats
+fiber -12: 15 points, probability 0.19992778

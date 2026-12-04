@@ -1,0 +1,15 @@
+distribution pair        sum distance, difference distance, parity entropy, conditional MI (nats)
+random Z2 sample 1       1.366466 1.615067 1.377135 1.604398
+random Z2 sample 2       1.555584 1.805036 1.376730 1.983890
+random Z2 sample 3       1.490630 1.751333 1.249222 1.992742
+Gaussian grid 2D s=1     0.693147 0.693147 1.386294 0.000000
+Gaussian grid 2D s=2     0.693147 0.693147 1.386294 0.000000
+Gaussian grid 2D s=4     0.693147 0.693147 1.386294 0.000000
+uniform interval 3       0.424343 0.424343 0.686962 0.161724
+uniform interval 20      0.497508 0.497508 0.693147 0.301869
+shifted Gaussian         0.346487 0.346600 0.693087 -0.000000
+Gaussian widths 3,5      0.409155 0.409155 0.693147 0.125163
+Bernoulli p=0.1          0.200316 0.271077 0.471393 0.000000
+Bernoulli p=0.01         0.042277 0.054983 0.097260 0.000000
+Bernoulli p=0.001        0.006522 0.007892 0.014415 0.000000
+separated intervals      0.840242 0.840242 0.693147 0.987338

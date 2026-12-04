@@ -1,0 +1,10 @@
+distribution                 H(X)   increment  min projection (48 coefficient pairs)
+Bin(60) x Bin(60)            5.5459 0.6932 2.7729
+Bin(60) x Bin(6)             4.3903 0.6967 1.6174
+Bin(60) x Bin(1)             3.4661 0.6932 0.6931
+Gaussian grid rho=0          6.9967 0.6931 3.4984
+Gaussian grid rho=0.9        6.1664 0.6931 2.6937
+Gaussian grid rho=0.99       5.0382 0.6931 1.5424
+line plus point (1/101)      2.8010 0.4089 0.0555
+uniform 30 x 30              6.8024 0.9976 3.4012
+uniform 30 x 3               4.4998 0.9232 1.0986

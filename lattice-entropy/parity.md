@@ -1,0 +1,15 @@
+# Entropy of a sum and a difference modulo two
+
+Let $X,Y$ be independent, finitely entropic discrete variables on an abelian group $G$ in which doubling is injective. All entropies here are in nats. Write $S=X+Y$, $D=X-Y$, and $W=S\bmod 2G=D\bmod 2G$. Then
+
+$$H(S)+H(D)-H(X)-H(Y)=H(W)+I(S;D\mid W).$$
+
+Indeed $(S,D)$ determines $(X,Y)$ since it determines $2X$ and $2Y$. Thus $H(S,D)=H(X)+H(Y)$. The residue $W$ is a function of each of $S,D$, so $I(S;D)=H(W)+I(S;D\mid W)$ by the chain rule. If doubling is not injective, the generally nonzero correction is $-H(X,Y\mid S,D)$ on the right.
+
+For the entropic Ruzsa distance $d[X;Y]=H(X-Y)-(H(X)+H(Y))/2$ evaluated on independent inputs, the left side is $d[X;Y]+d[X;-Y]$. It bounds $H(W)$, which in turn bounds each of $H(X\bmod 2G),H(Y\bmod 2G)$ by independence and conditioning. Combining with the standard comparison $d[X;-Y]\le3d[X;Y]$ gives a factor 4 in the mod-two entropy estimate on $\mathbb Z^d$. Green–Manners–Tao Lemma 7.2 gives a factor 10 there. The factor 4 here is a consequence of known inequalities; its optimal value and priority are unconfirmed. When $X,Y$ are copies of the same symmetric distribution, sum and difference have the same law, so either entropy increment is at least $H(W)/2$. [Green–Manners–Tao, Lemma 7.2](https://arxiv.org/abs/2306.13403) · [Gowers–Green–Manners–Tao, §7 following (7.4)](https://arxiv.org/abs/2311.05762)
+
+**Equality examples.** An iid lattice Gaussian on $\mathbb Z^d$ with full mass function proportional to $\exp(-Q(x)+\ell(x))$, where $Q$ is positive definite quadratic and $\ell$ is linear, has $I(S;D\mid W)=0$. For a given residue $w$, every $s,d$ in that coset occurs: $x=(s+d)/2$ and $y=(s-d)/2$. The joint mass is proportional to $\exp(-Q(s)/2+\ell(s))\exp(-Q(d)/2)$, so it factors on the product of the two cosets. Independent copies of any Bernoulli law also give equality. In the even residue the difference is fixed, and in the odd residue the sum is fixed. These examples supply no quantitative stability or classification theorem. Related work treats the Kac–Bernstein functional equation on abelian groups. [Feldman](https://arxiv.org/abs/2102.01592)
+
+For a uniform law on 20 consecutive integers the conditional mutual information is about 0.301869 nats. For two truncated, centered one-dimensional Gaussian grids of widths 3 and 5 it is about 0.125163. The implemented checks compute both distance terms and, separately, mutual information within each residue from its joint probabilities. For product Gaussian grids in two dimensions the two axis contributions add. Values printed zero to six decimals in a truncated numerical model are rounded values. [Program](parity.py) · [Output](parity-results.txt)
+
+Grade C, elementary identity and examples. A second mathematical reader checked the identity on paper. The finite computations were repeated using a separate program. No dedicated ChatGPT review of this note, Lean formalization or external peer review is recorded. Run `python3 parity.py` with the Python standard library.
