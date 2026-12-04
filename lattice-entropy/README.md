@@ -49,3 +49,5 @@ Tao’s Theorem 1.13 gives the half-bit gain asymptotically for identically dist
 Grade C (working corollary of a known theorem). Internal ChatGPT mathematical review requested corrections and accepted the inequality and proof with finite entropies. The exceptional-fiber bound, Beatty interpretation and distinction from existing dimensional bounds incorporate that review. The finite Beatty interval was independently reproduced at publication. There is no Lean formalization or external peer review recorded.
 
 From this directory run `python3 beatty.py` (standard library) and `python3 examples.py` (NumPy). The parity calculation has its own check and verification status.
+
+[Sharp entropy growth from all integer projections](projection-theorem/README.md). Grade B paper proof for fixed dimension, with the threshold examples and the corrected residue argument.

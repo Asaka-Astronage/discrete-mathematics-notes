@@ -25,3 +25,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
 
 - [Lattice entropy and conditional fibers](lattice-entropy/README.md). An explicit coordinatewise corollary of Wang, the corrected Beatty example and an independently checked [parity identity](lattice-entropy/parity.md). Grade C; verification details accompany each note.
+
+[Sharp entropy growth from all integer projections](lattice-entropy/projection-theorem/README.md). Grade B paper proof for fixed dimension, with the threshold examples and the corrected residue argument.

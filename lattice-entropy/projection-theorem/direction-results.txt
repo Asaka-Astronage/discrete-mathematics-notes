@@ -1,0 +1,4 @@
+D=4 p=0.1 increment=0.8013 bounded=0.9752 all=0.9752 normal=(2, -1)
+D=6 p=0.1 increment=1.2019 bounded=1.6254 all=1.6254 normal=(6, 133)
+D=6 p=0.05 increment=0.7960 bounded=1.1252 all=0.9926 normal=(7, -39)
+D=8 p=0.05 increment=1.0613 bounded=1.3896 all=1.3896 normal=(8, 45)

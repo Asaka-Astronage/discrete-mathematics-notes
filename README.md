@@ -7,3 +7,5 @@ Proof drafts, finite counterexamples, computations and selected Lean lemmas, wit
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
 
 [Lattice entropy growth along coordinates and the sum–difference identity modulo two](lattice-entropy/README.md)
+
+[Sharp entropy growth from all integer projections](lattice-entropy/projection-theorem/README.md). Grade B paper proof for fixed dimension, with the threshold examples and the corrected residue argument.
