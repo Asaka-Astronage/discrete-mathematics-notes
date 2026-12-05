@@ -27,3 +27,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [Lattice entropy and conditional fibers](lattice-entropy/README.md). An explicit coordinatewise corollary of Wang, the corrected Beatty example and an independently checked [parity identity](lattice-entropy/parity.md). Grade C; verification details accompany each note.
 
 [Sharp entropy growth from all integer projections](lattice-entropy/projection-theorem/README.md). Grade B paper proof for fixed dimension, with the threshold examples and the corrected residue argument.
+
+[Projection threshold bounds](lattice-entropy/projection-theorem/threshold-bounds.md) and [counterexamples for signed stopping conditions](lattice-entropy/projection-theorem/stopping-conditions.md). Grade C working notes with separate mathematical review and reproducible finite checks.

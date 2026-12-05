@@ -51,3 +51,5 @@ Grade C (working corollary of a known theorem). Internal ChatGPT mathematical re
 From this directory run `python3 beatty.py` (standard library) and `python3 examples.py` (NumPy). The parity calculation has its own check and verification status.
 
 [Sharp entropy growth from all integer projections](projection-theorem/README.md). Grade B paper proof for fixed dimension, with the threshold examples and the corrected residue argument.
+
+[Projection threshold bounds](projection-theorem/threshold-bounds.md) and [counterexamples for signed stopping conditions](projection-theorem/stopping-conditions.md). Grade C working notes with separate mathematical review and reproducible finite checks.
