@@ -1,0 +1,33 @@
+# Exact zero and a gap for stopping pairs
+
+Use the six conditional mutual informations and the four independent inputs defined in the [signed-coordinate note](../projection-theorem/stopping-conditions.md). All logarithms are natural. The lattice can have arbitrary finite dimension. The zero statements are about exact conditional independence on countable supports. Conditional mutual information can be defined by relative entropy even when marginal entropies are infinite.
+
+## Zero forces concentration on the lattice
+
+Let $G_v$ be the characteristic function of $a$ conditional on $b=v$, for each support point $v$. Given $b=v,d=w$, the characteristic functions of $S$ and $Z$ are $G_vG_w$ and $G_v\overline{G_w}$, respectively. In the torsion-free lattice, $(P,Q)$ determines $(v,w)$.
+
+* If $J'_1=0$, the sum product depends only on $v-w$. Taking $w=v$ gives a common square $G_v^2$.
+* For iid inputs the laws at $v$ and $-v$ agree. If $J'_2=0$, compare $(v,-v)$ with $(0,0)$ at fixed $v+w$ to obtain the same conclusion.
+* If $J_1=J_2=0$, the difference product depends only on $v+w$ and also only on $v-w$. Swapping $v,w$ shows the product is real. Setting $v=w$ gives equal moduli. At each frequency the complex numbers are therefore equal up to sign, hence have a common square. In the iid case symmetry gives $J_1=J_2=J_3$, so a single unprimed zero suffices.
+
+Fix a reference $v_0$. Its characteristic function is nonzero on a connected ball around the origin. On that same ball each quotient $G_v/G_{v_0}$ is continuous, takes values in $\{1,-1\}$, and equals 1 at the origin. Thus all conditional characteristic functions agree there. If $\phi_i$ are the two input characteristic functions, independence of the inputs and conditioning on $b$ give, for all $u$ and all $t$ in that ball,
+$$\phi_1(u+t)\phi_2(t-u)=\phi_1(t)\phi_2(t)\phi_1(u)\phi_2(-u).$$
+Apply this at $t$ and $-t$, take moduli and put $D(u)=|\phi_1(u)\phi_2(u)|$. Then $D(u+t)D(u-t)=D(t)^2D(u)^2$. For $t$ sufficiently small $D(t)>0$, so induction gives $D(nt)=D(t)^{n^2}$. At $t=2\pi e_j/N$, periodicity gives $D(t)=1$ for every sufficiently large $N$. For each input, the $j$-th coordinate must occupy a single residue class modulo each such $N$. Two different support coordinates would violate one of these congruences. Both laws are point masses. This argument removes the finite-support and exponential-moment conditions from the corresponding zero tests. The ratio problem along sequences with positive $k$ remains open.
+
+## A common label for countable triples
+
+Suppose all three unprimed conditional informations vanish, for any countably supported triple. Connect $p$ and $q$ when their joint mass is positive. The first two conditional independences make the law of $Z$ constant along each edge, hence on each component $g$. Thus $Z$ is independent of $(P,Q)$ conditional on $g$. The last conditional independence makes $(P,Q)$ a product conditional on each supported $z$. Such a product cannot put mass on two different components, because its cross-pairs would have positive mass. Thus $g$ is determined by $Z$ and $P,Q$ are independent conditional on $g$. Since $g$ is determined by either coordinate, its label cost is zero. This is the support-component argument associated with Gács–Körner common information.
+
+## Dust, large atoms and the stopping comparison
+
+Set $F(f)=I(P;Q\mid f(P))+H(f(P)\mid Q)$ and $R=\inf_f F(f)$. Always $|I(P;Q)-H(f(P))|\le F(f)$ when the terms are finite. Consider four iid inputs of law $(1-t)\delta_0+t\nu$ on the integers, with $\nu(0)=0$, $H(\nu)<\infty$ and $0<t\le 0.1$. Use the label $|P|$. With at most one nonzero draw the label equals $|Q|$, and with one nonzero draw its four possible positions give uniform sign pairs conditional on the absolute value. The probability of at least two dust draws is at most $6t^2$. On that event there are eleven possible position sets and the values cost at most $4H(\nu)$ in entropy. Splitting each term of $F$ on the event gives
+$$R\ \lesssim\ t^2[\log(1/t)+H(\nu)].$$
+For the two-input difference, discard the doubly nonzero branch by concavity. In the remaining branch the nonzero probability is $2t/(1+t)$ and its conditional law is $(\nu+\check\nu)/2$. Subtracting $H(X)=h(t)+tH(\nu)$ gives $k\gtrsim t[\log(1/t)+H(\nu)]$ in this range. Hence $R/k=O(t)$ uniformly for positive $k$. The limit concerns the actual dust mass tending to zero.
+
+The point-mass comparison in the Gowers–Green–Manners–Tao stopping inequality gives $k\le\eta(H(X_1)+H(X_2))/2$ by the entropic Ruzsa triangle inequality. For an iid integer law with largest atom $p_*=1-t$, use symmetry of the single-dust difference to retain both $H((\nu+\check\nu)/2)\ge H(\nu)$ and the bound $\log 2$. At $\eta=1/9$ this yields, for $0<t\le0.26$,
+$$k-H(X)/9\ \ge\ (8/9)h(t)-h(t^2)-(10/9)t\log2>0.$$
+Indeed the right side divided by $t$ is at least $(8/9-2t)\log(1/t)+(8/9)(1-t)-t-(10/9)\log2$, decreasing and positive at $0.26$. Consequently a positive stopping example has $p_*<0.74$. For completeness, conditional Pinsker applied to the sign of $B=X_1-X_2$ gives $k=I(B;X_2)\ge\frac12\mathbb E[\mathbb E(\operatorname{sgn}B\mid X_2)^2]$. Average the sign product of two differences over which of three iid samples is the common subtrahend. Its average is zero when all samples agree and $1/3$ otherwise. The resulting inequality $k\ge(1-\sum_x\mu(x)^3)/6$ then gives $k>(1-0.74^2)/6=0.0754$ nats. In particular positive iid $k\to0$ forces the largest atom to approach one.
+
+For the uniform law on the $N$ unit vectors all nonzero ordered differences are distinct. Hence $k=(1-1/N)\log N$, which violates the stopping comparison for $N\ge2$. In this model $\sum J\to6\log2$ and there are labels of bounded cost. The set of indices of odd multiplicity is common to $P,Q,Z$ for every draw; identifying all four drawn indices from it requires distinct draws. The label entropy alone gives no lower bound on the rank of an extracted model. A proposed weighted diagonal estimate double-counted both signs of the displacement and fails already for a fair Bernoulli law. The diagonal weight must count each unordered pair once.
+
+These Grade C paper deductions include the corrections from an independent ChatGPT mathematical review. Four numerical laws were also computed by a separate implementation. There is no Lean formalization. The entropy method uses the stopping comparisons in GGMT and the discrete sumset framework of Tao. [GGMT, §3](https://arxiv.org/abs/2311.05762) · [Tao on entropy sumsets](https://terrytao.wordpress.com/2009/06/25/sumset-and-inverse-sumset-theorems-for-shannon-entropy/) · [Numerical tables and programs](README.md)
