@@ -15,3 +15,5 @@ Proof drafts, finite counterexamples, computations and selected Lean lemmas, wit
 [Exact stopping conditions, the positive iid gap and local Gaussian and odd-cycle stability](lattice-entropy/stopping-and-stability/README.md) — Grade C paper deductions and finite computations, with review status for each result.
 
 [Explicit stopping gap for independent lattice marginals, finite conditioning tests and four supporting Lean files](lattice-entropy/nonidentical-stopping/README.md).
+
+[Reflection bounds for stopping pairs, a certified 17-point counterexample and integer carry identities](lattice-entropy/reflection-and-carries/README.md).

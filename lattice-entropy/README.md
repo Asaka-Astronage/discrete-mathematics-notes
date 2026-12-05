@@ -57,3 +57,5 @@ From this directory run `python3 beatty.py` (standard library) and `python3 exam
 [Exact stopping conditions, the positive iid gap and local Gaussian and odd-cycle stability](stopping-and-stability/README.md) — Grade C paper deductions and finite computations, with review status for each result.
 
 [Explicit stopping gap for independent lattice marginals, finite conditioning tests and four supporting Lean files](nonidentical-stopping/README.md).
+
+[Reflection bounds for stopping pairs, a certified 17-point counterexample and integer carry identities](reflection-and-carries/README.md).
