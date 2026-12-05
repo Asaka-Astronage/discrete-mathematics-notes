@@ -35,3 +35,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Explicit stopping gap for independent lattice marginals, finite conditioning tests and four supporting Lean files](lattice-entropy/nonidentical-stopping/README.md).
 
 [Reflection bounds for stopping pairs, a certified 17-point counterexample and integer carry identities](lattice-entropy/reflection-and-carries/README.md).
+
+[Collision-entropy counterexamples, conditional sums and score updates](lattice-entropy/collision-and-score/README.md). Exact certificates for the ratios 24/25 and 35/36, with four sets of finite experiments and their verification status.
