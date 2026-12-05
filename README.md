@@ -13,3 +13,5 @@ Proof drafts, finite counterexamples, computations and selected Lean lemmas, wit
 [Projection threshold bounds](lattice-entropy/projection-theorem/threshold-bounds.md) and [counterexamples for signed stopping conditions](lattice-entropy/projection-theorem/stopping-conditions.md). Grade C working notes with separate mathematical review and reproducible finite checks.
 
 [Exact stopping conditions, the positive iid gap and local Gaussian and odd-cycle stability](lattice-entropy/stopping-and-stability/README.md) — Grade C paper deductions and finite computations, with review status for each result.
+
+[Explicit stopping gap for independent lattice marginals, finite conditioning tests and four supporting Lean files](lattice-entropy/nonidentical-stopping/README.md).

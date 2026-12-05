@@ -55,3 +55,5 @@ From this directory run `python3 beatty.py` (standard library) and `python3 exam
 [Projection threshold bounds](projection-theorem/threshold-bounds.md) and [counterexamples for signed stopping conditions](projection-theorem/stopping-conditions.md). Grade C working notes with separate mathematical review and reproducible finite checks.
 
 [Exact stopping conditions, the positive iid gap and local Gaussian and odd-cycle stability](stopping-and-stability/README.md) — Grade C paper deductions and finite computations, with review status for each result.
+
+[Explicit stopping gap for independent lattice marginals, finite conditioning tests and four supporting Lean files](nonidentical-stopping/README.md).

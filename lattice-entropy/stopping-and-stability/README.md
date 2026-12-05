@@ -39,3 +39,5 @@ python "$src/period_four.py"
 python "$src/combine_perturbations.py"
 python "$src/finish_perturbations.py"
 ```
+
+[Independent marginals, the gap 19/1200, a three-cell rejection and auxiliary Lean proofs](../nonidentical-stopping/README.md).
