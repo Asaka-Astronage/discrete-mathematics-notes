@@ -41,3 +41,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [A coordinatewise minimum with positive distance on the Boolean group](lattice-entropy/collision-and-score/fixed-point-checks/README.md). Interval bounds for the Bernoulli saddle at $\eta=1/9$ and finite checks for embedded integer Gaussians.
 
 [One-bit descent and the coset-support gap](lattice-entropy/support-and-descent/README.md) gives the proofs, a finite support enumeration and the unresolved directional inequality. [Finite-group thresholds](lattice-entropy/finite-group-thresholds/README.md) includes a binomial certificate for all prime cycles of order at least 2053.
+
+[Odd-order entropy thresholds](lattice-entropy/odd-order-search/README.md) gives the product and point-mass bounds, the fixed-parameter obstruction on prime cycles and the replay of 96 full numerical witnesses.

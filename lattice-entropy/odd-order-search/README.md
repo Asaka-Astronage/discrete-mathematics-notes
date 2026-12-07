@@ -1,0 +1,62 @@
+# Two-law entropy thresholds in odd order
+
+On the tested vector spaces over the fields of orders 3, 5 and 7, the smallest observed threshold was 1 to numerical precision. The same search found thresholds below 1 on cyclic groups of orders 8, 9 and 11. The finite searches give upper estimates. A lower bound of 1 on any of the odd-characteristic families remains open.
+
+For independent draws, put $d(a,b)=H(a-b)-(H(a)+H(b))/2$, with natural logarithms. Given reference laws $a,b$, competitor laws $x,y$ and a uniform subgroup law $U_S$, set
+
+$$k=d(x,y),\quad D=d(a,x)+d(b,y),\quad A=\min_{S\le G}\{d(a,U_S)+d(b,U_S)\}.$$
+
+The cheapest zero-distance pair costs $\eta A$. A competitor with $A>D$ beats it when $\eta>k/(A-D)$. The infimum of these thresholds is $\eta_0(G)$. The formula for subgroup costs, the zero-distance characterization and earlier prime-cycle results are in the [finite-group threshold note](../finite-group-thresholds/README.md).
+
+| Group | Observed threshold, rounded | Extent of test |
+|---|---:|---|
+| $\mathbb F_3^n$, $\mathbb F_5^n$, $\mathbb F_7^n$ | 1.000000 | Through dimensions 5, 4 and 3 respectively |
+| $\mathbb Z/8$ | 0.99593 | The previous search found a slightly smaller value |
+| $\mathbb Z/9$, $\mathbb Z/9\times\mathbb Z/3$ | 0.8537 | Both have competitors below 1 |
+| $\mathbb Z/11$, $\mathbb F_{11}^2$ | 0.6851 | The cyclic witness also embeds in the plane |
+| $\mathbb Z/59$ | 0.257568364 | Structured initialization followed by local optimization recovers the earlier Gaussian value |
+
+The search varied all four laws and also tied selected pairs of laws. It used nine initialization families, a smoothed minimum for optimization, and the actual minimum over subgroups for evaluation. Six families detected a violation on all five small control groups. Hamming balls, shells and subgroup unions each missed at least one. At the largest target dimensions there were 924 and 1,381 optimized starts on the ternary and quinary spaces respectively. The calibration mainly measures sensitivity to essentially cyclic witnesses. The cutoff for counting a numerical improvement was $1-10^{-4}$.
+
+## Two inequalities for competitors
+
+**Products.** For product laws write $a_j'=A_j-D_j$ in coordinate $j$. Entropy additivity gives $k=\sum k_j$ and $D=\sum D_j$. Testing the product of the minimizing coordinate subgroups gives $A\le\sum A_j$. Hence when $A>D$,
+$$
+\frac{k}{A-D}\ge\frac{\sum_{j:a_j'>0}k_j}{\sum_{j:a_j'>0}a_j'}\ge\min_{j:a_j'>0}\frac{k_j}{a_j'}.
+$$
+If $k_j=0$, the two competitors are uniforms on cosets of a common subgroup. Translation invariance then gives $A_j\le D_j$. Thus a product witness cannot improve on its best eligible coordinate.
+
+**A point mass or a uniform competitor.** If $x$ is a point mass, testing $S=\{0\}$ gives $A-D\le H(b)-H(b-y)+H(y)/2\le H(y)/2=k$. If $x=U_G$, testing $S=G$ gives $k-(A-D)\ge H(b-y)-H(y)\ge0$. The same statements hold on interchanging the two coordinates. For $a=x=\delta_0$, $b=U_G$ and any $y$ of positive entropy, all subgroup costs equal $(\log|G|)/2$ and the threshold is exactly 1.
+
+## What the odd-order sum and difference identity gives
+
+For independent $X,Y$ on an odd-order abelian group, $(X,Y)\mapsto(X+Y,X-Y)$ is a bijection. Its joint entropy is $H(X)+H(Y)$, so
+$$I(X+Y;X-Y)=d(X,Y)+d(X,-Y).$$
+Conditioning gives the averaged identity when $X,Y$ are independent given the conditioning variable. Without invertibility of 2 the argument fails. Independent uniform variables on a nontrivial elementary 2-group have zero Ruzsa distances on the right and mutual information $\log|G|$ on the left. A bound by properties shared by all odd-order groups alone could not establish a fixed positive two-law descent parameter.
+
+Indeed, for any fixed $\eta>0$, take an integer $N>2^{(1+2\eta)/\eta}$ and a prime $p\ge N^2$. Use the uniform law on $0,\ldots,N-1$ for each of the four laws on $\mathbb Z/p$. The difference has at most $2N-1$ values, so $k<\log 2$. It has greater entropy than either summand since the translated interval laws differ, hence $k>0$. Here $D=2k$, and the two available subgroups give $A=\min(\log N,\log p-\log N)=\log N$. Thus $(1+2\eta)k<\eta A$. This elementary bound was added in preparing the release. The earlier binomial certificate gives a much smaller sufficient prime for $\eta=1/9$. [Prime-cycle certificate](../finite-group-thresholds/README.md)
+
+## Near a point mass
+
+Set both references equal to a positive law $a$, and both competitors equal to $b_\varepsilon=(1-\varepsilon)\delta_0+\varepsilon q$, where $q$ is uniform on $\{g,-g\}$ with $g\ne-g$. Assume the trivial subgroup realizes $A$. Put $L=\log(1/\varepsilon)$ and $\Delta=-\sum (a*q)\log a-H(a)$. Expanding the entropy on the two new atoms gives
+$$
+ k=\varepsilon(L+1-\log 2)+O(\varepsilon^2L),\qquad
+ A-D=\varepsilon(L+1+\log2-2\Delta)+O(\varepsilon^2L).
+$$
+The ratio therefore equals $1+2(\Delta-\log2)/L+O(L^{-2})$. Testing the subgroup generated by $g$ forces the average within-line entropy to be at most half the logarithm of its order. For a generator of order $r$, the search minimizes the mean of $\Delta$ over mixtures of line laws with that entropy constraint. The sampled objectives at $r=3,5,7,8,9,11,13$ were 1.792, 1.445, 1.126, 1.006, 0.907, 0.755 and 0.644 respectively. Values above $\log2$ from this nonconvex optimization do not settle on which side of $\log2$ the infimum lies.
+
+## Verification and reproduction
+
+Grade C research note. The two competitor lemmas were checked on paper in a separate Claude review. An independent implementation checked four reported witnesses, including the order-59 control and an equality point on the ternary three-space. The original rounded-table audit checked 253 ratios. The release replay checks all 276 ratios accompanied by unrounded components and reconstructs all 96 stored quadruples by real-space convolution with every subgroup quotient. The local searches and limiting fits have no optimality certificate. The release-stage interval argument above has no separate review. This work has no completed ChatGPT research review or Lean formalization.
+
+Use Python 3 with NumPy and SciPy. Run the following from this directory.
+
+```sh
+python replay.py
+python sum_difference.py
+python search.py example.json 3 1 3x3:subset
+```
+
+The last command runs a new time-budgeted search, whose number of starts depends on the machine. The archive contains the terminal measurements and full probability vectors where retained. Other scripts repeat the tied search, small-distance search, line optimization and product checks. [299 final records](search-results.json.gz) · [Tied laws](sym.py) · [Small distance](k0.py) · [Line perturbations](line.py) · [Products](prodcheck.py)
+
+The pair functional is the one used by Gowers, Green, Manners and Tao in characteristic two. Their bounded-torsion theorem uses a different multivariable argument. These experiments concern extension of the pair functional and supply no general bounded-torsion theorem. [Characteristic two](https://arxiv.org/abs/2311.05762) · [Bounded torsion](https://arxiv.org/abs/2404.02244)
