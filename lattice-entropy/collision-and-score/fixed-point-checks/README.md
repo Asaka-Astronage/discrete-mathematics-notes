@@ -64,3 +64,5 @@ python3 wrapped_flow.py
 python3 bernoulli_search.py
 python3 joint_comparisons.py
 ~~~
+
+The positive-distance saddle can also be compared with the [global one-bit descent bound and support theorem](../../support-and-descent/README.md). The finite-cycle extension has [explicit prime-cycle counterexamples](../../finite-group-thresholds/README.md).
