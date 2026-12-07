@@ -61,3 +61,5 @@ From this directory run `python3 beatty.py` (standard library) and `python3 exam
 [Reflection bounds for stopping pairs, a certified 17-point counterexample and integer carry identities](reflection-and-carries/README.md).
 
 [Collision-entropy counterexamples, conditional sums and score updates](collision-and-score/README.md). Exact certificates for the ratios 24/25 and 35/36, with four sets of finite experiments and their verification status.
+
+[A coordinatewise minimum with positive distance on the Boolean group](collision-and-score/fixed-point-checks/README.md). Interval bounds for the Bernoulli saddle at $\eta=1/9$ and finite checks for embedded integer Gaussians.
