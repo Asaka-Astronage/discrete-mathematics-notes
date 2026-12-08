@@ -47,3 +47,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Reference laws and entropy minimizers](lattice-entropy/referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.
 
 [Prime-power entropy thresholds and weighted sums](lattice-entropy/prime-power-search/README.md) gives the rank-two and rank-three searches, a conditional quadratic subgroup bound and a sparse family with logarithmic growth.
+
+The order of a Latin square supporting a nonconstant scalar cancellation at prime modulus $p$ must be divisible by $p$. Growing-rank product laws also disprove a proposed shortcut from large entropy growth to bounded subgroup distance. [Divisibility proof, product examples and corrected bounds](lattice-entropy/latin-square-endgame/README.md)

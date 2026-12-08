@@ -59,3 +59,5 @@ python subgroup_ratios.py subgroup-ratios.json
 python search_families.py example.json 1 7x7:2:1:g2b
 python search_tied.py tied-example.json 1 7x7:2:1
 ```
+
+The order of a Latin square supporting a nonconstant scalar cancellation at prime modulus $p$ must be divisible by $p$. Growing-rank product laws also disprove a proposed shortcut from large entropy growth to bounded subgroup distance. [Divisibility proof, product examples and corrected bounds](../latin-square-endgame/README.md)
