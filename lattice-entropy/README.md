@@ -67,3 +67,5 @@ From this directory run `python3 beatty.py` (standard library) and `python3 exam
 [One-bit descent and the coset-support gap](support-and-descent/README.md) gives the proofs, a finite support enumeration and the unresolved directional inequality. [Finite-group thresholds](finite-group-thresholds/README.md) includes a binomial certificate for all prime cycles of order at least 2053.
 
 [Odd-order entropy thresholds](odd-order-search/README.md) gives the product and point-mass bounds, the fixed-parameter obstruction on prime cycles and the replay of 96 full numerical witnesses.
+
+[Reference laws and entropy minimizers](referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.

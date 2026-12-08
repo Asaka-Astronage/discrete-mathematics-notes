@@ -60,3 +60,5 @@ python search.py example.json 3 1 3x3:subset
 The last command runs a new time-budgeted search, whose number of starts depends on the machine. The archive contains the terminal measurements and full probability vectors where retained. Other scripts repeat the tied search, small-distance search, line optimization and product checks. [299 final records](search-results.json.gz) · [Tied laws](sym.py) · [Small distance](k0.py) · [Line perturbations](line.py) · [Products](prodcheck.py)
 
 The pair functional is the one used by Gowers, Green, Manners and Tao in characteristic two. Their bounded-torsion theorem uses a different multivariable argument. These experiments concern extension of the pair functional and supply no general bounded-torsion theorem. [Characteristic two](https://arxiv.org/abs/2311.05762) · [Bounded torsion](https://arxiv.org/abs/2404.02244)
+
+[Reference laws and entropy minimizers](../referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.

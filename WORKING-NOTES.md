@@ -43,3 +43,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [One-bit descent and the coset-support gap](lattice-entropy/support-and-descent/README.md) gives the proofs, a finite support enumeration and the unresolved directional inequality. [Finite-group thresholds](lattice-entropy/finite-group-thresholds/README.md) includes a binomial certificate for all prime cycles of order at least 2053.
 
 [Odd-order entropy thresholds](lattice-entropy/odd-order-search/README.md) gives the product and point-mass bounds, the fixed-parameter obstruction on prime cycles and the replay of 96 full numerical witnesses.
+
+[Reference laws and entropy minimizers](lattice-entropy/referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.
