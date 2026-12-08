@@ -42,3 +42,5 @@ python uniform_reference.py 0.004
 python uniform_reference.py 0.002
 python variation_check.py
 ```
+
+For odd prime powers, the explicit one-law constant in Shmalo’s Theorem 1 yields a two-law threshold greater than $1/(20.5q^2+5)$, conditional on that theorem. [Prime-power calculations](../prime-power-search/README.md)

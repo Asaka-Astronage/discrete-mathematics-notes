@@ -45,3 +45,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Odd-order entropy thresholds](lattice-entropy/odd-order-search/README.md) gives the product and point-mass bounds, the fixed-parameter obstruction on prime cycles and the replay of 96 full numerical witnesses.
 
 [Reference laws and entropy minimizers](lattice-entropy/referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.
+
+[Prime-power entropy thresholds and weighted sums](lattice-entropy/prime-power-search/README.md) gives the rank-two and rank-three searches, a conditional quadratic subgroup bound and a sparse family with logarithmic growth.

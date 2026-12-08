@@ -62,3 +62,5 @@ The last command runs a new time-budgeted search, whose number of starts depends
 The pair functional is the one used by Gowers, Green, Manners and Tao in characteristic two. Their bounded-torsion theorem uses a different multivariable argument. These experiments concern extension of the pair functional and supply no general bounded-torsion theorem. [Characteristic two](https://arxiv.org/abs/2311.05762) · [Bounded torsion](https://arxiv.org/abs/2404.02244)
 
 [Reference laws and entropy minimizers](../referenced-minima/README.md) gives the interval-reference first variation and both implications between the two-law threshold and the finite-group entropic Freiman–Ruzsa constant.
+
+The extension to primes 7, 11, 13 and 17 in ranks two and three includes all 116 family winners and subgroup-quotient checks. [Prime-power calculations](../prime-power-search/README.md)
