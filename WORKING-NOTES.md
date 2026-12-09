@@ -49,3 +49,7 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Prime-power entropy thresholds and weighted sums](lattice-entropy/prime-power-search/README.md) gives the rank-two and rank-three searches, a conditional quadratic subgroup bound and a sparse family with logarithmic growth.
 
 The order of a Latin square supporting a nonconstant scalar cancellation at prime modulus $p$ must be divisible by $p$. Growing-rank product laws also disprove a proposed shortcut from large entropy growth to bounded subgroup distance. [Divisibility proof, product examples and corrected bounds](lattice-entropy/latin-square-endgame/README.md)
+
+## Cyclic difference matrices for Erdős problem 734
+
+[Finite designs and prior work](cyclic-difference-matrices/README.md) · [All certificate counts](cyclic-difference-matrices/counts.csv) · [Plane restrictions](cyclic-difference-matrices/plane-counts.csv)
