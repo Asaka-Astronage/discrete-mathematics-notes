@@ -1,0 +1,28 @@
+PASS small_2: 1 point, all 0 pairs and 13 projections
+PASS small_3: 1 point, all 0 pairs and 13 projections
+PASS small_4: 4 points, all 6 pairs and 13 projections
+PASS small_5: 7 points, all 21 pairs and 13 projections
+PASS packing_6_0_0_0: 8 points, all 28 pairs and 13 projections
+PASS slices_7_19: 19 points, all 171 pairs and 13 projections
+PASS packing_8_0_0_0: 28 points, all 378 pairs and 13 projections
+PASS packing_9_0_0_0: 27 points, all 351 pairs and 13 projections
+PASS packing_10_0_0_0: 52 points, all 1326 pairs and 13 projections
+PASS maximal_11: 109 points, all 5886 pairs and 13 projections, 0 addable
+PASS maximal_13: 157 points, all 12246 pairs and 13 projections, 0 addable
+PASS maximal17: 277 points, all 38226 pairs and 13 projections, 0 addable
+PASS packing_25_0_1_2: 525 points, all 137550 pairs and 13 projections, stabilizer order 25, largest low cell 5
+PASS orbitB: 525 points, all 137550 pairs and 13 projections, stabilizer order 25, largest low cell 5
+PASS micro6: 508 points, all 128778 pairs and 13 projections, stabilizer order 1, largest low cell 6
+PASS micro7: 498 points, all 123753 pairs and 13 projections, stabilizer order 1, largest low cell 7
+PASS fourdim5: 25 points, all 300 pairs and 40 projections
+PASS five_code: 41 points, all 820 pairs and 121 projections
+PASS phantom_5_4: 13 simple views, all 78 pair histograms, 0 common points
+PASS phantom_25_4: 13 simple views, all 78 pair histograms, 0 common points
+PASS side 5 exhaustive: 5,712 rooted maxima, 102,000 translates, maximum 7
+PASS side 11: 24 valid slopes, compatible outsiders overlap at most 4
+PASS side 13: 48 valid slopes, compatible outsiders overlap at most 4
+PASS side 17: 120 valid slopes, compatible outsiders overlap at most 4
+PASS manifest SHA-256, 643 distinct expected cases, 26,767,375 clauses, 22,063,891 LRAT lines
+PASS TeX: 0 unbalanced braces, 0 unmatched environments, 0 undefined refs/eqrefs/cites, clean escaping
+PASS paper.tex exactly regenerated from PAPER.md
+100% PASS: 20 geometric witnesses plus manifest (550,847 bytes), finite checks and manuscript lint.

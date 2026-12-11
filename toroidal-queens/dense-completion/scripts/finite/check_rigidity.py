@@ -1,0 +1,1 @@
+../../../completion-and-bounds/exact-boards/check_rigidity.py

@@ -1,0 +1,38 @@
+Proposed name
+Maximum number of nonattacking line queens on the three-dimensional toroidal board of side n.
+
+Data
+1, 1, 1, 4, 7, 8, 19, 28, 27, 52, 121
+
+Offset
+1,4
+
+Definition
+The cells are triples in (Z/nZ)^3. Two distinct cells attack if their difference is t*v modulo n for some integer t and some nonzero v in {-1,0,1}^3. Opposite directions define the same lines. a(n) is the maximum size of a subset containing no attacking pair. The one-cell board gives a(1)=1.
+
+Comments
+At n=13 and 17 the values are 169 and 289. These are isolated additional values; the initial data end at n=11. Placements and their translates are labeled when enumerated, but a(n) is a maximum cardinality. Each queen can attack along axes, face diagonals and body diagonals, with wraparound.
+
+Formulas
+a(n) <= n^2. For n>1, a(n)=n^2 iff gcd(n,210)=1.
+If n>=3 is odd and gcd(n,210)>1, then a(n)<=n^2-5.
+If 7 divides n exactly once, a(n)<=n^2-7.
+525 <= a(25) <= 620, a(35) <= 1215, a(49) <= 2396.
+
+Examples
+For n=3 all nonzero differences are signed directions, so a(3)=1.
+At n=4 the set {(0,0,0), (0,1,2), (1,2,0), (1,3,2)} is independent. The eight coordinate parity classes form four complementary pairs, each a clique, so a(4)=4.
+At n=6, reducing all coordinates modulo 2 gives eight classes. Within each class any two distinct points attack. An eight-point placement attains the upper bound.
+At n=11, the plane z=2x+4y modulo 11 has 121 points and meets every queen line exactly once.
+
+References and links
+Dense partial placements of toroidal line queens, Appendix A (manuscript accompanying this draft). Coordinate witnesses and LRAT-certified exclusions for sides 7, 8 and 10 accompany the manuscript.
+Z. Halberstam, M. Lee, C. Schildkraut, Modular n-queens in higher dimensions, Theorem 1.1, https://arxiv.org/abs/2611.14754v1
+K. K. Williams, Torus Queen Independence, https://arxiv.org/abs/2404.18237v4
+L. Allison, C. N. Yee, M. McGaughey, Three Dimensional Queens Problems, Monash Technical Report 89/130, https://allisons.org/ll/AlgDS/Recn/Queens3D/
+
+Cross-references
+A068940 concerns the ordinary cube without wraparound. A085801 concerns the two-dimensional torus.
+
+Keywords
+nonn, hard, more

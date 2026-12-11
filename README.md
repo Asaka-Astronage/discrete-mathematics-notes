@@ -1,5 +1,7 @@
 # Working notes on discrete mathematics
 
+Integrated manuscript on dense completion, including the side-17 classification and the improved side-25 upper bound of 620. [Paper, Lean proofs and certificate checks](toroidal-queens/dense-completion/README.md)
+
 [Unique completion, exact maxima through side 10 and residue bounds](toroidal-queens/completion-and-bounds/README.md)
 
 [Toroidal queens: completion, exact small boards and a 525-point placement](toroidal-queens/README.md)

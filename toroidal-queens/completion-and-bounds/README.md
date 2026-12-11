@@ -1,5 +1,7 @@
 # Unique completion, exact small boards, and residue bounds for toroidal queens
 
+Integrated manuscript on dense completion, including the side-17 classification and the improved side-25 upper bound of 620. [Paper, Lean proofs and certificate checks](../dense-completion/README.md)
+
 On the board $(\mathbb Z/n\mathbb Z)^d$, an independent placement meets each signed queen line in at most one point. Write $Q_d(n)$ for its largest possible size and $h=n^{d-1}-|S|$ for the deficit of a placement $S$.
 
 | Result | Evidence |
