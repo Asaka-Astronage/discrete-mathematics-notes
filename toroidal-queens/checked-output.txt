@@ -1,0 +1,16 @@
+{1: 1, 2: 72, 3: 1452, 4: 10504, 5: 28458, 6: 25824, 7: 5712}
+[(0, 0, 0), (0, 1, 2), (0, 2, 4), (1, 3, 1), (1, 4, 3), (2, 1, 1), (4, 3, 2)]
+
+525 points on the order-25 cube pass all pair and line tests
+
+cube origin coefficients (1, 72, 1452, 10504, 28458, 25824, 5712) optimal placements 102000
+unique physical completion 11 3 [(0, 4, 9)]
+unique physical completion 17 4 [(2, 11, 15, 15), (6, 14, 10, 12)]
+unique physical completion 17 4 [(0, 0, 0, 0), (15, 1, 0, 0)]
+unique physical completion 121 3 [(0, 0, 0)]
+face join 3 1 8 8 1
+face join 3 2 40 36 1
+face join 4 1 16 16 1
+face join 4 2 136 136 1
+face join 4 3 832 816 1
+face join 5 3 5984 5984 1
