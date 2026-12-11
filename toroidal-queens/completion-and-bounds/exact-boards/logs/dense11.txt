@@ -1,0 +1,1 @@
+11 6 contained in full affine plane / other [6048, 0] exception None

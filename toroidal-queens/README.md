@@ -1,5 +1,7 @@
 # Completing almost-full toroidal queen placements
 
+[Unique completion, exact maxima through side 10 and residue bounds](completion-and-bounds/README.md)
+
 For a nonattacking placement on a modular board in dimension at least three, a deficit of at most the dimension minus two determines a unique full completion. The proof checks signed diagonals for composite as well as prime orders. Williams’s general deficit conjecture remains open. The full-placement criterion is due to Halberstam, Lee and Schildkraut. Related coordinate-direction completion results are discussed below. [Williams](https://arxiv.org/html/2404.18237v4) · [Halberstam, Lee and Schildkraut](https://arxiv.org/html/2611.14754v1)
 
 Research draft. The gluing and signed-line marginal argument was checked against its stated hypotheses during publication. The finite values have separate implementations. Priority remains unconfirmed. No A/B/C grade or separate ChatGPT referee report is recorded for this release. No Lean proof is recorded.

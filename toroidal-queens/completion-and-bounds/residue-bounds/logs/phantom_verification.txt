@@ -1,0 +1,4 @@
+55 18 holes in EACH of 13 families; all 39325 integer line sums verified; point extrema -252 979 shadow extrema 24 25
+65 72 holes in EACH of 13 families; all 54925 integer line sums verified; point extrema -1246 4904 shadow extrema 33 37
+77 84 holes in EACH of 13 families; all 77077 integer line sums verified; point extrema -182 1048 shadow extrema 17 19
+91 42 holes in EACH of 13 families; all 107653 integer line sums verified; point extrema -1811 10507 shadow extrema 24 25

@@ -1,0 +1,47 @@
+five_code verified 41
+fourdim5 verified 25
+maximal_11 verified 109
+maximal_13 verified 157
+packing_10_0_0_0 verified 52
+packing_10_0_2_4 verified 40
+packing_25_0_1_2 verified 525
+packing_25_0_1_3 verified 425
+packing_25_0_1_7 verified 425
+packing_25_1_1_12 verified 425
+packing_25_1_1_2 verified 525
+packing_25_1_1_3 verified 525
+packing_25_1_1_7 verified 425
+packing_25_1_1_8 verified 425
+packing_25_1_2_10 verified 325
+packing_25_1_2_11 verified 425
+packing_25_1_2_12 verified 425
+packing_25_1_2_3 verified 525
+packing_25_1_2_4 verified 425
+packing_25_1_2_5 verified 375
+packing_25_1_2_6 verified 375
+packing_25_1_2_7 verified 375
+packing_25_1_2_8 verified 375
+packing_25_1_2_9 verified 375
+packing_25_1_3_10 verified 350
+packing_25_1_3_4 verified 425
+packing_25_1_3_5 verified 425
+packing_25_1_3_7 verified 375
+packing_25_1_3_8 verified 325
+packing_25_1_5_7 verified 375
+packing_6_0_0_0 verified 8
+packing_7_0_0_0 verified 19
+packing_7_0_1_2 verified 7
+packing_7_1_2_3 verified 7
+packing_8_0_0_0 verified 28
+packing_9_0_0_0 verified 27
+phantom_25_4 pairwise consistent, no candidate
+phantom_25_5 pairwise consistent, no candidate
+phantom_5_4 pairwise consistent, no candidate
+phantom_5_5 pairwise consistent, no candidate
+slices_7_19 verified 19
+small_2 verified 1
+small_3 verified 1
+small_4 verified 4
+small_5 verified 7
+overlap <= 4 for every slope; 11 graph planes 264 one-sided minimum distance 110
+overlap <= 4 for every slope; 13 graph planes 624 one-sided minimum distance 156

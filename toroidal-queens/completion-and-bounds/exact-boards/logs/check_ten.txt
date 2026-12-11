@@ -1,0 +1,14 @@
+rooted size-seven sets 5712 all 102000 orbit reps 12
+checked root 1
+checked root 2
+checked root 3
+checked root 4
+checked root 5
+checked root 6
+checked root 7
+checked root 8
+checked root 9
+checked root 10
+checked root 11
+checked root 12
+independent UNSAT 53

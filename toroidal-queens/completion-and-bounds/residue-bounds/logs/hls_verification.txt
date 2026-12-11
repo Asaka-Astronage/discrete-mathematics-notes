@@ -1,0 +1,9 @@
+alternant identity and distinct-root tests passed in exact arithmetic
+10 5 mass 252 full mean 126/5 single-hole-per-direction origin value 24
+15 5 mass 3003 full mean 1001/5 single-hole-per-direction origin value 197
+25 5 mass 53130 full mean 10626/5 single-hole-per-direction origin value 2123
+35 5 mass 324632 full mean 46376/5 single-hole-per-direction origin value 9259
+35 7 mass 6724520 full mean 1344904/7 single-hole-per-direction origin value 192126
+49 7 mass 85900584 full mean 12271512/7 single-hole-per-direction origin value 1753128
+5 5 mass 1 full mean 1/5 single-hole-per-direction origin value 0
+7 7 mass 1 full mean 1/7 single-hole-per-direction origin value 0

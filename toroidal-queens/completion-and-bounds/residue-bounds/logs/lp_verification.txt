@@ -1,0 +1,14 @@
+5 theta 10 exact; characters covered 125
+5 theta_plus_constraints 10 exact; characters covered 125
+7 theta 49/2 exact; characters covered 343
+7 theta_plus_constraints 49/2 exact; characters covered 343
+10 theta 80 exact; characters covered 1000
+10 theta_plus_constraints 80 exact; characters covered 1000
+15 theta 125 exact; characters covered 3375
+15 theta_plus_constraints 125 exact; characters covered 3375
+25 theta 625 exact; characters covered 15625
+25 theta_plus_constraints 625 exact; characters covered 15625
+35 theta 1225 exact; characters covered 42875
+35 theta_plus_constraints 1225 exact; characters covered 42875
+49 theta 2401 exact; characters covered 117649
+49 theta_plus_constraints 2401 exact; characters covered 117649

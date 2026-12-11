@@ -1,0 +1,7 @@
+planar levels [1, 49, 588, 2156, 2450, 882, 196, 28]
+target 20 largest 7 roots 1
+target 20 largest 6 roots 1
+target 20 largest 5 roots 2
+target 20 largest 4 roots 4
+target 20 largest 3 roots 3
+UNSAT 20

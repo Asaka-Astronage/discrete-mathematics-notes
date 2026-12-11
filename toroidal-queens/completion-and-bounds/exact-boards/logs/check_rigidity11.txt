@@ -1,0 +1,1 @@
+11 2D rows 88 rigid for 6 dense slices; full through origin 24 all full 264

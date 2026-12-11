@@ -1,5 +1,7 @@
 # Working notes on discrete mathematics
 
+[Unique completion, exact maxima through side 10 and residue bounds](toroidal-queens/completion-and-bounds/README.md)
+
 [Toroidal queens: completion, exact small boards and a 525-point placement](toroidal-queens/README.md)
 
 Proof drafts, finite counterexamples, computations and selected Lean lemmas, with related literature in the individual notes. Proposed solutions and counterexamples await independent mathematical review unless the entry cites an earlier published solution.

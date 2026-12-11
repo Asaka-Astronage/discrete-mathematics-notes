@@ -1,0 +1,9 @@
+3 normalized axial families checked 3
+5 normalized axial families checked 11
+7 normalized axial families checked 26
+9 normalized axial families checked 50
+11 normalized axial families checked 85
+15 normalized axial families checked 196
+25 normalized axial families checked 806
+35 normalized axial families checked 2091
+49 normalized axial families checked 5500

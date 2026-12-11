@@ -1,0 +1,14 @@
+first parity orbits 12
+finished first pattern (0, 7, 14, 41, 48, 56, 117)
+finished first pattern (0, 7, 14, 41, 48, 56, 122)
+finished first pattern (0, 7, 14, 42, 56, 83, 122)
+finished first pattern (0, 7, 35, 42, 51, 58, 86)
+finished first pattern (0, 7, 35, 42, 51, 58, 91)
+finished first pattern (0, 7, 35, 42, 54, 81, 118)
+finished first pattern (0, 7, 35, 42, 54, 96, 118)
+finished first pattern (0, 7, 35, 43, 51, 89, 117)
+finished first pattern (0, 7, 35, 43, 58, 96, 114)
+finished first pattern (0, 7, 35, 43, 58, 96, 119)
+finished first pattern (0, 7, 35, 43, 71, 86, 119)
+finished first pattern (0, 7, 35, 73, 81, 114, 116)
+UNSAT 53

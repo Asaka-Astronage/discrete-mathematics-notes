@@ -1,0 +1,1 @@
+13 2D rows 4524 rigid for 8 dense slices; full through origin 48 all full 624

@@ -1,0 +1,8 @@
+n7 layer-0 cases by size Counter({4: 200, 3: 132, 5: 90, 6: 24, 7: 4})
+n7 cases 450 exit codes Counter({20: 450})
+non-UNSAT cases: []
+n8 cases 465 exit codes Counter({20: 465})
+rooted 7-sets 5712 orbit representatives 12
+n10 fine cases 1008 exit codes Counter({20: 1008})
+non-UNSAT: []
+q25 cases 276 exit codes Counter({20: 276})

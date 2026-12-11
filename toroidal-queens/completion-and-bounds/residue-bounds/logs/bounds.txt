@@ -1,0 +1,29 @@
+hyperplane residue multiplicity estimates passed
+p,r,energy minimum 5 0 0
+p,r,energy minimum 5 1 5
+p,r,energy minimum 5 2 6
+p,r,energy minimum 5 3 6
+p,r,energy minimum 5 4 5
+p,r,energy minimum 7 0 0
+p,r,energy minimum 7 1 7
+p,r,energy minimum 7 2 9
+p,r,energy minimum 7 3 10
+p,r,energy minimum 7 4 10
+p,r,energy minimum 7 5 9
+p,r,energy minimum 7 6 7
+board,prime,shadow threshold 5 5 5
+board,prime,shadow threshold 7 7 7
+board,prime,shadow threshold 10 5 5
+board,prime,shadow threshold 15 5 5
+board,prime,shadow threshold 25 5 0
+board,prime,shadow threshold 35 5 5
+board,prime,shadow threshold 35 7 10
+board,prime,shadow threshold 49 7 0
+board,prime,shadow threshold 55 5 5
+board,prime,shadow threshold 77 7 9
+dimension,order,h,trade threshold 4 17 3 4
+dimension,order,h,trade threshold 5 37 4 8
+dimension,order,h,trade threshold 6 67 5 16
+cube5 maximum 7 origin-rooted counts [(1, 1), (2, 72), (3, 1452), (4, 10504), (5, 28458), (6, 25824), (7, 5712)]
+n=10 subgroup bound 56
+Wave 1 lower certificate: 525 different labels in every order-25 direction

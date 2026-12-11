@@ -1,0 +1,1 @@
+all normalized origin-hole cases UNSAT 40 max 21 by verified construction

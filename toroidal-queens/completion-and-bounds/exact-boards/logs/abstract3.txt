@@ -1,0 +1,5 @@
+3 1 27 27 exhaustive
+3 2 0 0 exhaustive
+3 3 0 0 exhaustive
+3 4 0 0 exhaustive
+3 5 0 0 exhaustive

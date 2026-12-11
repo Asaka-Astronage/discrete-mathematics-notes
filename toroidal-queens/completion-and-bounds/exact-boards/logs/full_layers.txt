@@ -1,0 +1,2 @@
+11 2d 88 full through origin 24 all full 264 nonlinear 0
+13 2d 4524 full through origin 48 all full 624 nonlinear 0
